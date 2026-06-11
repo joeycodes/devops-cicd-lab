@@ -6,7 +6,7 @@ terraform {
 
 resource "null_resource" "hello" {
   triggers = {
-    message = "deploy version 1" 
+    message = "deploy version 2" 
   }
   provisioner "local-exec" {
     command = "echo 'Applied! message = ${self.triggers.message}'"
